@@ -1,0 +1,157 @@
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+F:\Edoft BackUp\Copy of 9-june-08\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+E:\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+E:\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+F:\EDOFT-HAQ Foundation\EDOFT-Project\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+E:\EDOFT-26 May\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+E:\Shinersoft Project\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+E:\Edoft-29 May\EDOFT\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+D:\Projects\Edoft\EDOFT\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\ResolveAssemblyReference.cache
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+E:\Shinersoft Project\EDOFTExpress\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayer.csprojResolveAssemblyReference.cache
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayer.csprojResolveAssemblyReference.cache
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.dll
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DomainLayerAssembly.pdb
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.dll
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.dll
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.pdb
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\DataLayerAssembly.dll.config
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\TransactionLayerAssembly.pdb
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Debug\Utility.pdb
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayer.csproj.AssemblyReference.cache
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayer.csproj.CoreCompileInputs.cache
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLa.5E103439.Up2Date
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.dll
+F:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Debug\DomainLayerAssembly.pdb

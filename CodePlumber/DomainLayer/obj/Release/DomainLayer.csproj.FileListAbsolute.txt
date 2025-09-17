@@ -1,0 +1,33 @@
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DomainLayerAssembly.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DomainLayerAssembly.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DataLayerAssembly.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\TransactionLayerAssembly.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\Utility.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\Utility.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DataLayerAssembly.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\TransactionLayerAssembly.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Release\ResolveAssemblyReference.cache
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Release\DomainLayerAssembly.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DomainLayer\obj\Release\DomainLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DomainLayerAssembly.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DomainLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DataLayerAssembly.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\TransactionLayerAssembly.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\Utility.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\Utility.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DataLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\TransactionLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Release\ResolveAssemblyReference.cache
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Release\DomainLayerAssembly.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Release\DomainLayerAssembly.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DomainLayerAssembly.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DomainLayerAssembly.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DataLayerAssembly.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\TransactionLayerAssembly.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\Utility.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\Utility.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\DataLayerAssembly.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\bin\Release\TransactionLayerAssembly.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Release\DomainLayerAssembly.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Release\DomainLayerAssembly.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DomainLayer\obj\Release\DomainLayer.csprojResolveAssemblyReference.cache

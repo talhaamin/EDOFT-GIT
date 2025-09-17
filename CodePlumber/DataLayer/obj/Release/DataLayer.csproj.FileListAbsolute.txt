@@ -1,0 +1,24 @@
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DataLayer\bin\Release\DataLayerAssembly.dll.config
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DataLayer\bin\Release\DataLayerAssembly.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DataLayer\bin\Release\DataLayerAssembly.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DataLayer\bin\Release\Utility.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DataLayer\bin\Release\Utility.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DataLayer\obj\Release\ResolveAssemblyReference.cache
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DataLayer\obj\Release\DataLayerAssembly.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\CodePlumber\DataLayer\obj\Release\DataLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\bin\Release\DataLayerAssembly.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\bin\Release\DataLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\bin\Release\Utility.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\bin\Release\Utility.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\obj\Release\ResolveAssemblyReference.cache
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\obj\Release\DataLayerAssembly.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\obj\Release\DataLayerAssembly.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\bin\Release\DataLayerAssembly.dll.config
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\bin\Release\DataLayerAssembly.dll.config
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\bin\Release\DataLayerAssembly.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\bin\Release\DataLayerAssembly.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\bin\Release\Utility.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\bin\Release\Utility.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\obj\Release\DataLayerAssembly.dll
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\obj\Release\DataLayerAssembly.pdb
+C:\D\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\CodePlumber\DataLayer\obj\Release\DataLayer.csprojResolveAssemblyReference.cache

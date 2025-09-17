@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="DomainContext">
+  <DataContextMoniker Name="/DomainContextDataContext" />
+  <nestedChildShapes>
+    <classShape Id="4602ee21-4272-446e-a10c-b3e16c7cc32c" absoluteBounds="3.375, 2.375, 2, 1.26050048828125">
+      <DataClassMoniker Name="/DomainContextDataContext/Branch" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5b504608-6e19-49e0-9ce0-750c25e075f2" absoluteBounds="3.39, 2.835, 1.9700000000000002, 0.70050048828125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d9d20869-85f6-4e42-96d7-83876049a948" absoluteBounds="0.625, 0.5, 2, 2.4109318033854166">
+      <DataClassMoniker Name="/DomainContextDataContext/Department" />
+      <nestedChildShapes>
+        <elementListCompartment Id="71125391-137d-414d-86c1-36bf64cf403a" absoluteBounds="0.64000000000000012, 0.96, 1.9700000000000002, 1.8509318033854165" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="43401611-7c6e-48d4-9d8c-d0ce446f71f0" absoluteBounds="0.75, 3.125, 2, 3.0683211263020831">
+      <DataClassMoniker Name="/DomainContextDataContext/School" />
+      <nestedChildShapes>
+        <elementListCompartment Id="79f7e042-71b0-4b74-966f-2cafe1cb4b2d" absoluteBounds="0.76500000000000012, 3.585, 1.9700000000000002, 2.508321126302083" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 3.38025024414063); (3.375 : 3.38025024414063)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DomainContextDataContext/School/School_Branch" />
+      <nodes>
+        <classShapeMoniker Id="43401611-7c6e-48d4-9d8c-d0ce446f71f0" />
+        <classShapeMoniker Id="4602ee21-4272-446e-a10c-b3e16c7cc32c" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

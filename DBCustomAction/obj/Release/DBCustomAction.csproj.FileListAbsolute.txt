@@ -1,0 +1,14 @@
+E:\ShinersoftProject\EDOFT\EDOFTExpress\DBCustomAction\bin\Release\DBCustomAction.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\DBCustomAction\bin\Release\DBCustomAction.pdb
+E:\ShinersoftProject\EDOFT\EDOFTExpress\DBCustomAction\obj\Release\ResolveAssemblyReference.cache
+E:\ShinersoftProject\EDOFT\EDOFTExpress\DBCustomAction\obj\Release\DBCustomAction.DeployInstaller.resources
+E:\ShinersoftProject\EDOFT\EDOFTExpress\DBCustomAction\obj\Release\DBCustomAction.csproj.GenerateResource.Cache
+E:\ShinersoftProject\EDOFT\EDOFTExpress\DBCustomAction\obj\Release\DBCustomAction.dll
+E:\ShinersoftProject\EDOFT\EDOFTExpress\DBCustomAction\obj\Release\DBCustomAction.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\DBCustomAction\bin\Release\DBCustomAction.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\DBCustomAction\bin\Release\DBCustomAction.pdb
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\DBCustomAction\obj\Release\ResolveAssemblyReference.cache
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\DBCustomAction\obj\Release\DBCustomAction.DeployInstaller.resources
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\DBCustomAction\obj\Release\DBCustomAction.csproj.GenerateResource.Cache
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\DBCustomAction\obj\Release\DBCustomAction.dll
+D:\Projects\Edoft\Final EDOFT\HAQ Foundation\EDOFTExpress\DBCustomAction\obj\Release\DBCustomAction.pdb

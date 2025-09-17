@@ -1,0 +1,1872 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{6EA3A40B-DADC-4586-A1C8-75B1D11B710B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EdoftExpress</RootNamespace>
+    <AssemblyName>EdoftExpress</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <ManifestCertificateThumbprint>454638C2E1751059C89E93DA64C4CB5F2549CE37</ManifestCertificateThumbprint>
+    <ManifestKeyFile>EdoftExpress_TemporaryKey.pfx</ManifestKeyFile>
+    <GenerateManifests>true</GenerateManifests>
+    <SignManifests>false</SignManifests>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <PublishUrl>D:\Projects\Edoft\Final EDOFT\Publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="RichTextBoxPrintCtrl, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Documents and Settings\zansari.SHINER\My Documents\Visual Studio 2008\Projects\RichTextBoxPrintCtrl\RichTextBoxPrintCtrl\bin\Debug\RichTextBoxPrintCtrl.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="EDOFTDataSet11.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>EDOFTDataSet11.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="EDOFTDataSet21.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>EDOFTDataSet21.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="EDOFTDataSet31.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>EDOFTDataSet31.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="EDOFTDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>EDOFTDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="frmAboutBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAboutBox.Designer.cs">
+      <DependentUpon>frmAboutBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDistributeVoucherHF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDistributeVoucherHF.Designer.cs">
+      <DependentUpon>frmDistributeVoucherHF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFeeNotices.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFeeNotices.Designer.cs">
+      <DependentUpon>frmFeeNotices.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFeeReminderLetter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFeeReminderLetter.Designer.cs">
+      <DependentUpon>frmFeeReminderLetter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmFeesChallanDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmFeesChallanDetail.Designer.cs">
+      <DependentUpon>FrmFeesChallanDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFeesChallanDuplicate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFeesChallanDuplicate.Designer.cs">
+      <DependentUpon>frmFeesChallanDuplicate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFeesReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFeesReports.Designer.cs">
+      <DependentUpon>frmFeesReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmIssueLetter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmIssueLetter.Designer.cs">
+      <DependentUpon>frmIssueLetter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageCircular.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageCircular.Designer.cs">
+      <DependentUpon>frmManageCircular.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageFeesChallanReceive.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageFeesChallanReceive.Designer.cs">
+      <DependentUpon>frmManageFeesChallanReceive.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageFeesCollectionHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageFeesCollectionHistory.Designer.cs">
+      <DependentUpon>frmManageFeesCollectionHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmmanageLetter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmmanageLetter.Designer.cs">
+      <DependentUpon>frmmanageLetter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageNotices.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageNotices.Designer.cs">
+      <DependentUpon>frmManageNotices.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmManageReligion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmManageReligion.Designer.cs">
+      <DependentUpon>FrmManageReligion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmNoticesDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmNoticesDashBoard.Designer.cs">
+      <DependentUpon>frmNoticesDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPopUpAddNotice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPopUpAddNotice.Designer.cs">
+      <DependentUpon>frmPopUpAddNotice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrinFeesClearnceM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrinFeesClearnceM.Designer.cs">
+      <DependentUpon>frmPrinFeesClearnceM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrintFeesClearance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrintFeesClearance.Designer.cs">
+      <DependentUpon>frmPrintFeesClearance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrintFeeVoucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrintFeeVoucher.Designer.cs">
+      <DependentUpon>frmPrintFeeVoucher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrintLetter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrintLetter.Designer.cs">
+      <DependentUpon>frmPrintLetter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrintReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrintReport.Designer.cs">
+      <DependentUpon>frmPrintReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrintVoucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrintVoucher.Designer.cs">
+      <DependentUpon>frmPrintVoucher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmStudentFeesDiscount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStudentFeesDiscount.Designer.cs">
+      <DependentUpon>frmStudentFeesDiscount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmStudentLists.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStudentLists.Designer.cs">
+      <DependentUpon>frmStudentLists.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTest.Designer.cs">
+      <DependentUpon>frmTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTestCompileTimetable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTestCompileTimetable.Designer.cs">
+      <DependentUpon>frmTestCompileTimetable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTimetablePopup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTimetablePopup.Designer.cs">
+      <DependentUpon>frmTimetablePopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendanceDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendanceDashBoard.Designer.cs">
+      <DependentUpon>frmAttendanceDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMainTimetable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMainTimetable.designer.cs">
+      <DependentUpon>frmMainTimetable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageEmpDailyAttendanceGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageEmpDailyAttendanceGrid.Designer.cs">
+      <DependentUpon>frmManageEmpDailyAttendanceGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageFeesScheduleDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageFeesScheduleDetail.Designer.cs">
+      <DependentUpon>frmManageFeesScheduleDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmManageFeesScheduleGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmManageFeesScheduleGrid.Designer.cs">
+      <DependentUpon>FrmManageFeesScheduleGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageStdDailyAttendanceGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageStdDailyAttendanceGrid.Designer.cs">
+      <DependentUpon>frmManageStdDailyAttendanceGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageStdSubjectAttendanceGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageStdSubjectAttendanceGrid.Designer.cs">
+      <DependentUpon>frmManageStdSubjectAttendanceGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageStudentDailyAttendanceDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageStudentDailyAttendanceDetail.Designer.cs">
+      <DependentUpon>frmManageStudentDailyAttendanceDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageSubject.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageSubject.Designer.cs">
+      <DependentUpon>frmManageSubject.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageTechDailyAttendanceGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageTechDailyAttendanceGrid.Designer.cs">
+      <DependentUpon>frmManageTechDailyAttendanceGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageTechSubjectAttendanceGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageTechSubjectAttendanceGrid.Designer.cs">
+      <DependentUpon>frmManageTechSubjectAttendanceGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPopupReportsStudent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPopupReportsStudent.Designer.cs">
+      <DependentUpon>frmPopupReportsStudent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPopUpSchool.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPopUpSchool.designer.cs">
+      <DependentUpon>frmPopUpSchool.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPopUpSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPopUpSearch.Designer.cs">
+      <DependentUpon>frmPopUpSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDashBoard.Designer.cs">
+      <DependentUpon>frmDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEmployeeDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEmployeeDashBoard.Designer.cs">
+      <DependentUpon>frmEmployeeDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFeesDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFeesDashBoard.Designer.cs">
+      <DependentUpon>frmFeesDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmInstituteDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmInstituteDashBoard.Designer.cs">
+      <DependentUpon>frmInstituteDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageAdmissionTypeDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageAdmissionTypeDetail.Designer.cs">
+      <DependentUpon>frmManageAdmissionTypeDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageAdmissionTypeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageAdmissionTypeGrid.Designer.cs">
+      <DependentUpon>frmManageAdmissionTypeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageAllowanceDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageAllowanceDetail.Designer.cs">
+      <DependentUpon>frmManageAllowanceDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageAllowanceTypeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageAllowanceTypeGrid.Designer.cs">
+      <DependentUpon>frmManageAllowanceTypeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageAppraisalTypeDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageAppraisalTypeDetail.Designer.cs">
+      <DependentUpon>frmManageAppraisalTypeDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageAppraisalTypeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageAppraisalTypeGrid.Designer.cs">
+      <DependentUpon>frmManageAppraisalTypeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageBonusDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageBonusDetail.Designer.cs">
+      <DependentUpon>frmManageBonusDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageBonusTypeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageBonusTypeGrid.Designer.cs">
+      <DependentUpon>frmManageBonusTypeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageBranchDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageBranchDetail.Designer.cs">
+      <DependentUpon>frmManageBranchDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageBranchGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageBranchGrid.Designer.cs">
+      <DependentUpon>frmManageBranchGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageBuildingDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageBuildingDetail.Designer.cs">
+      <DependentUpon>frmManageBuildingDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageBuildingsGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageBuildingsGrid.Designer.cs">
+      <DependentUpon>frmManageBuildingsGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageClassDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageClassDetail.Designer.cs">
+      <DependentUpon>frmManageClassDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageClassGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageClassGrid.Designer.cs">
+      <DependentUpon>frmManageClassGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageDeductionDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageDeductionDetail.Designer.cs">
+      <DependentUpon>frmManageDeductionDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageDeductionTypeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageDeductionTypeGrid.Designer.cs">
+      <DependentUpon>frmManageDeductionTypeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageDepartmentDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageDepartmentDetail.Designer.cs">
+      <DependentUpon>frmManageDepartmentDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageDepartmentGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageDepartmentGrid.Designer.cs">
+      <DependentUpon>frmManageDepartmentGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageEmployeeDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageEmployeeDetail.Designer.cs">
+      <DependentUpon>frmManageEmployeeDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageEmployeeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageEmployeeGrid.Designer.cs">
+      <DependentUpon>frmManageEmployeeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageFeesDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageFeesDetail.Designer.cs">
+      <DependentUpon>frmManageFeesDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageFeesGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageFeesGrid.Designer.cs">
+      <DependentUpon>frmManageFeesGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageFeesTypeDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageFeesTypeDetail.Designer.cs">
+      <DependentUpon>frmManageFeesTypeDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageFeesTypeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageFeesTypeGrid.Designer.cs">
+      <DependentUpon>frmManageFeesTypeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageFloorDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageFloorDetail.Designer.cs">
+      <DependentUpon>frmManageFloorDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageFloorGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageFloorGrid.Designer.cs">
+      <DependentUpon>frmManageFloorGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageGradeDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageGradeDetail.Designer.cs">
+      <DependentUpon>frmManageGradeDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageGradeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageGradeGrid.Designer.cs">
+      <DependentUpon>frmManageGradeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageInstituteDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageInstituteDetail.Designer.cs">
+      <DependentUpon>frmManageInstituteDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageInstituteGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageInstituteGrid.Designer.cs">
+      <DependentUpon>frmManageInstituteGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageJobTitleDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageJobTitleDetail.Designer.cs">
+      <DependentUpon>frmManageJobTitleDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageJobTitleGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageJobTitleGrid.Designer.cs">
+      <DependentUpon>frmManageJobTitleGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageJobTypeDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageJobTypeDetail.Designer.cs">
+      <DependentUpon>frmManageJobTypeDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageJobTypeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageJobTypeGrid.Designer.cs">
+      <DependentUpon>frmManageJobTypeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageLeaveTypeDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageLeaveTypeDetail.Designer.cs">
+      <DependentUpon>frmManageLeaveTypeDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageLeaveTypeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageLeaveTypeGrid.Designer.cs">
+      <DependentUpon>frmManageLeaveTypeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManagePaymentTypeDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManagePaymentTypeDetail.Designer.cs">
+      <DependentUpon>frmManagePaymentTypeDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManagePaymentTypeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManagePaymentTypeGrid.Designer.cs">
+      <DependentUpon>frmManagePaymentTypeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageReports.Designer.cs">
+      <DependentUpon>frmManageReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageResultDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageResultDetail.Designer.cs">
+      <DependentUpon>frmManageResultDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageResultsGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageResultsGrid.Designer.cs">
+      <DependentUpon>frmManageResultsGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageRoomDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageRoomDetail.Designer.cs">
+      <DependentUpon>frmManageRoomDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageRoomGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageRoomGrid.Designer.cs">
+      <DependentUpon>frmManageRoomGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageSectionDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageSectionDetail.Designer.cs">
+      <DependentUpon>frmManageSectionDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageSectionGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageSectionGrid.Designer.cs">
+      <DependentUpon>frmManageSectionGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageSessionDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageSessionDetail.Designer.cs">
+      <DependentUpon>frmManageSessionDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageSessionGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageSessionGrid.Designer.cs">
+      <DependentUpon>frmManageSessionGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageShiftTypeGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageShiftTypeGrid.Designer.cs">
+      <DependentUpon>frmManageShiftTypeGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageStudentDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageStudentDetail.Designer.cs">
+      <DependentUpon>frmManageStudentDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageStudentGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageStudentGrid.Designer.cs">
+      <DependentUpon>frmManageStudentGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageTaxTypeDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageTaxTypeDetail.Designer.cs">
+      <DependentUpon>frmManageTaxTypeDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageTaxTypeGrid..cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageTaxTypeGrid..Designer.cs">
+      <DependentUpon>frmManageTaxTypeGrid..cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageTimetableDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageTimetableDetail.Designer.cs">
+      <DependentUpon>frmManageTimetableDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageTimetableGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageTimetableGrid.Designer.cs">
+      <DependentUpon>frmManageTimetableGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageUserDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageUserDetail.Designer.cs">
+      <DependentUpon>frmManageUserDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageUserGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageUserGrid.Designer.cs">
+      <DependentUpon>frmManageUserGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageUserGroupDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageUserGroupDetail.Designer.cs">
+      <DependentUpon>frmManageUserGroupDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageUserGroupGrid..cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageUserGroupGrid..Designer.cs">
+      <DependentUpon>frmManageUserGroupGrid..cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPopUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPopUp.Designer.cs">
+      <DependentUpon>frmPopUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPopupReportsInstitute.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPopupReportsInstitute.Designer.cs">
+      <DependentUpon>frmPopupReportsInstitute.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReultsDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReultsDashBoard.Designer.cs">
+      <DependentUpon>frmReultsDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmStudentDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStudentDashBoard.Designer.cs">
+      <DependentUpon>frmStudentDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageSubjectGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageSubjectGrid.Designer.cs">
+      <DependentUpon>frmManageSubjectGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTemplateDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTemplateDetail.Designer.cs">
+      <DependentUpon>frmTemplateDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTemplateGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTemplateGrid.Designer.cs">
+      <DependentUpon>frmTemplateGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTimetableDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTimetableDashBoard.Designer.cs">
+      <DependentUpon>frmTimetableDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUserDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUserDashBoard.Designer.cs">
+      <DependentUpon>frmUserDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalVariabel.cs" />
+    <Compile Include="MainWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainWindow.Designer.cs">
+      <DependentUpon>MainWindow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmAboutBox.resx">
+      <DependentUpon>frmAboutBox.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendanceDashBoard.resx">
+      <DependentUpon>frmAttendanceDashBoard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDistributeVoucherHF.resx">
+      <DependentUpon>frmDistributeVoucherHF.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFeeNotices.resx">
+      <DependentUpon>frmFeeNotices.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFeeReminderLetter.resx">
+      <DependentUpon>frmFeeReminderLetter.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmFeesChallanDetail.resx">
+      <DependentUpon>FrmFeesChallanDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFeesChallanDuplicate.resx">
+      <DependentUpon>frmFeesChallanDuplicate.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFeesReports.resx">
+      <DependentUpon>frmFeesReports.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmIssueLetter.resx">
+      <DependentUpon>frmIssueLetter.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMainTimetable.resx">
+      <DependentUpon>frmMainTimetable.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageCircular.resx">
+      <DependentUpon>frmManageCircular.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageEmpDailyAttendanceGrid.resx">
+      <DependentUpon>frmManageEmpDailyAttendanceGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageFeesChallanReceive.resx">
+      <DependentUpon>frmManageFeesChallanReceive.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageFeesCollectionHistory.resx">
+      <DependentUpon>frmManageFeesCollectionHistory.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageFeesScheduleDetail.resx">
+      <DependentUpon>frmManageFeesScheduleDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmManageFeesScheduleGrid.resx">
+      <DependentUpon>FrmManageFeesScheduleGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmmanageLetter.resx">
+      <DependentUpon>frmmanageLetter.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageNotices.resx">
+      <DependentUpon>frmManageNotices.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmManageReligion.resx">
+      <DependentUpon>FrmManageReligion.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageStdDailyAttendanceGrid.resx">
+      <DependentUpon>frmManageStdDailyAttendanceGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageStdSubjectAttendanceGrid.resx">
+      <DependentUpon>frmManageStdSubjectAttendanceGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageStudentDailyAttendanceDetail.resx">
+      <DependentUpon>frmManageStudentDailyAttendanceDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageSubject.resx">
+      <DependentUpon>frmManageSubject.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageTechDailyAttendanceGrid.resx">
+      <DependentUpon>frmManageTechDailyAttendanceGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageTechSubjectAttendanceGrid.resx">
+      <DependentUpon>frmManageTechSubjectAttendanceGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmNoticesDashBoard.resx">
+      <DependentUpon>frmNoticesDashBoard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPopUpAddNotice.resx">
+      <DependentUpon>frmPopUpAddNotice.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPopupReportsStudent.resx">
+      <DependentUpon>frmPopupReportsStudent.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPopUpSchool.resx">
+      <DependentUpon>frmPopUpSchool.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPopUpSearch.resx">
+      <DependentUpon>frmPopUpSearch.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDashBoard.resx">
+      <DependentUpon>frmDashBoard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEmployeeDashBoard.resx">
+      <DependentUpon>frmEmployeeDashBoard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFeesDashBoard.resx">
+      <DependentUpon>frmFeesDashBoard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmInstituteDashBoard.resx">
+      <DependentUpon>frmInstituteDashBoard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageAdmissionTypeDetail.resx">
+      <DependentUpon>frmManageAdmissionTypeDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageAdmissionTypeGrid.resx">
+      <DependentUpon>frmManageAdmissionTypeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageAllowanceDetail.resx">
+      <DependentUpon>frmManageAllowanceDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageAllowanceTypeGrid.resx">
+      <DependentUpon>frmManageAllowanceTypeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageAppraisalTypeDetail.resx">
+      <DependentUpon>frmManageAppraisalTypeDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageAppraisalTypeGrid.resx">
+      <DependentUpon>frmManageAppraisalTypeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageBonusDetail.resx">
+      <DependentUpon>frmManageBonusDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageBonusTypeGrid.resx">
+      <DependentUpon>frmManageBonusTypeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageBranchDetail.resx">
+      <DependentUpon>frmManageBranchDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageBranchGrid.resx">
+      <DependentUpon>frmManageBranchGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageBuildingDetail.resx">
+      <DependentUpon>frmManageBuildingDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageBuildingsGrid.resx">
+      <DependentUpon>frmManageBuildingsGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageClassDetail.resx">
+      <DependentUpon>frmManageClassDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageClassGrid.resx">
+      <DependentUpon>frmManageClassGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageDeductionDetail.resx">
+      <DependentUpon>frmManageDeductionDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageDeductionTypeGrid.resx">
+      <DependentUpon>frmManageDeductionTypeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageDepartmentDetail.resx">
+      <DependentUpon>frmManageDepartmentDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageDepartmentGrid.resx">
+      <DependentUpon>frmManageDepartmentGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageEmployeeDetail.resx">
+      <DependentUpon>frmManageEmployeeDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageEmployeeGrid.resx">
+      <DependentUpon>frmManageEmployeeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageFeesDetail.resx">
+      <DependentUpon>frmManageFeesDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageFeesGrid.resx">
+      <DependentUpon>frmManageFeesGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageFeesTypeDetail.resx">
+      <DependentUpon>frmManageFeesTypeDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageFeesTypeGrid.resx">
+      <DependentUpon>frmManageFeesTypeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageFloorDetail.resx">
+      <DependentUpon>frmManageFloorDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageFloorGrid.resx">
+      <DependentUpon>frmManageFloorGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageGradeDetail.resx">
+      <DependentUpon>frmManageGradeDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageGradeGrid.resx">
+      <DependentUpon>frmManageGradeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageInstituteDetail.resx">
+      <DependentUpon>frmManageInstituteDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageInstituteGrid.resx">
+      <DependentUpon>frmManageInstituteGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageJobTitleDetail.resx">
+      <DependentUpon>frmManageJobTitleDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageJobTitleGrid.resx">
+      <DependentUpon>frmManageJobTitleGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageJobTypeDetail.resx">
+      <DependentUpon>frmManageJobTypeDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageJobTypeGrid.resx">
+      <DependentUpon>frmManageJobTypeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageLeaveTypeDetail.resx">
+      <DependentUpon>frmManageLeaveTypeDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageLeaveTypeGrid.resx">
+      <DependentUpon>frmManageLeaveTypeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManagePaymentTypeDetail.resx">
+      <DependentUpon>frmManagePaymentTypeDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManagePaymentTypeGrid.resx">
+      <DependentUpon>frmManagePaymentTypeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageReports.resx">
+      <DependentUpon>frmManageReports.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageResultDetail.resx">
+      <DependentUpon>frmManageResultDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageResultsGrid.resx">
+      <DependentUpon>frmManageResultsGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageRoomDetail.resx">
+      <DependentUpon>frmManageRoomDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageRoomGrid.resx">
+      <DependentUpon>frmManageRoomGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageSectionDetail.resx">
+      <DependentUpon>frmManageSectionDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageSectionGrid.resx">
+      <DependentUpon>frmManageSectionGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageSessionDetail.resx">
+      <DependentUpon>frmManageSessionDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageSessionGrid.resx">
+      <DependentUpon>frmManageSessionGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageShiftTypeGrid.resx">
+      <DependentUpon>frmManageShiftTypeGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageStudentDetail.resx">
+      <DependentUpon>frmManageStudentDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageStudentGrid.resx">
+      <DependentUpon>frmManageStudentGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageTaxTypeDetail.resx">
+      <DependentUpon>frmManageTaxTypeDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageTaxTypeGrid..resx">
+      <DependentUpon>frmManageTaxTypeGrid..cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageTimetableDetail.resx">
+      <DependentUpon>frmManageTimetableDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageTimetableGrid.resx">
+      <DependentUpon>frmManageTimetableGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageUserDetail.resx">
+      <DependentUpon>frmManageUserDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageUserGrid.resx">
+      <DependentUpon>frmManageUserGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageUserGroupDetail.resx">
+      <DependentUpon>frmManageUserGroupDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageUserGroupGrid..resx">
+      <DependentUpon>frmManageUserGroupGrid..cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPopUp.resx">
+      <DependentUpon>frmPopUp.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPopupReportsInstitute.resx">
+      <DependentUpon>frmPopupReportsInstitute.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrinFeesClearnceM.resx">
+      <DependentUpon>frmPrinFeesClearnceM.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrintFeesClearance.resx">
+      <DependentUpon>frmPrintFeesClearance.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrintFeeVoucher.resx">
+      <DependentUpon>frmPrintFeeVoucher.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrintLetter.resx">
+      <DependentUpon>frmPrintLetter.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrintReport.resx">
+      <DependentUpon>frmPrintReport.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrintVoucher.resx">
+      <DependentUpon>frmPrintVoucher.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReultsDashBoard.resx">
+      <DependentUpon>frmReultsDashBoard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmStudentDashBoard.resx">
+      <DependentUpon>frmStudentDashBoard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageSubjectGrid.resx">
+      <DependentUpon>frmManageSubjectGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmStudentFeesDiscount.resx">
+      <DependentUpon>frmStudentFeesDiscount.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmStudentLists.resx">
+      <DependentUpon>frmStudentLists.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTemplateDetail.resx">
+      <DependentUpon>frmTemplateDetail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTemplateGrid.resx">
+      <DependentUpon>frmTemplateGrid.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTest.resx">
+      <DependentUpon>frmTest.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTestCompileTimetable.resx">
+      <DependentUpon>frmTestCompileTimetable.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTimetableDashBoard.resx">
+      <DependentUpon>frmTimetableDashBoard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTimetablePopup.resx">
+      <DependentUpon>frmTimetablePopup.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUserDashBoard.resx">
+      <DependentUpon>frmUserDashBoard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainWindow.resx">
+      <DependentUpon>MainWindow.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Employee\EmployeeList.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\HaqFoundationFeesChallanFine.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\HaqFoundationFeesChallanCustom.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\HaqStudentFeesHistory.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\FeeOutstandingList.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\FeeReminderLetter.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\HaqAdvanceFeesChallan.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\HaqFeesCollectionHistory.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\HaqFoundationFeeChallanClearance.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\HaqFoundationFeeChallanDuplicate.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\FeesChallan-1.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\FeeCollection.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\FeesChallan.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\HaqFoundationFeeChallan.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\HaqFoundationFeesChallan.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\HaqFoundationOutstandingList.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\MonthlyFeesCollectionReport.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\OutstandingList.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\OutstandingListNew.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\rptAddressList.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\StudentFeeLedger.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\StudentFeesHistory.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\YearlyFeesCollectionReport.rdlc" />
+    <EmbeddedResource Include="Reports\Fees\YearlyReport.rdlc" />
+    <EmbeddedResource Include="Reports\Institute\Branch\BranchList.rdlc" />
+    <EmbeddedResource Include="Reports\Institute\Class\ClassList.rdlc" />
+    <EmbeddedResource Include="Reports\Institute\Department\DepartmentList.rdlc" />
+    <EmbeddedResource Include="Reports\Institute\InstituteList.rdlc" />
+    <EmbeddedResource Include="Reports\Notice\rptNotice.rdlc" />
+    <EmbeddedResource Include="Reports\Student\rptStudentContacts.rdlc" />
+    <EmbeddedResource Include="Reports\Student\rptStudentAddress.rdlc" />
+    <EmbeddedResource Include="Reports\Student\rptStudentList.rdlc" />
+    <EmbeddedResource Include="Reports\Student\rptStudentListDiscount.rdlc" />
+    <EmbeddedResource Include="Reports\Student\rptStudentRegister.rdlc" />
+    <EmbeddedResource Include="Reports\Student\StudentList.rdlc" />
+    <EmbeddedResource Include="Reports\User\UserList.rdlc" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Reports\Fees\DataSetFeesChallan.cs">
+      <DependentUpon>DataSetFeesChallan.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Fees\DataSetFeesChallan.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetFeesChallan.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Fees\DataSetVoucher.cs">
+      <DependentUpon>DataSetVoucher.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Fees\DataSetVoucher.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetVoucher.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Fees\DataSetV_StudentProfile.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetV_StudentProfile.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ReportUtility\ReportHelper.cs" />
+    <Compile Include="Utility.cs" />
+    <Compile Include="Utility\Converter.cs" />
+    <Compile Include="Utility\GUIUtility.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="CodePlumber\DataLayer\DataLayer.csproj">
+      <Project>{EA5DE58A-7FEC-41BA-A178-D6E616CD91E1}</Project>
+      <Name>DataLayer</Name>
+    </ProjectReference>
+    <ProjectReference Include="CodePlumber\DomainLayer\DomainLayer.csproj">
+      <Project>{B0C314E3-FCBB-4B4B-BE6B-3BBCC264B5AB}</Project>
+      <Name>DomainLayer</Name>
+    </ProjectReference>
+    <ProjectReference Include="CodePlumber\Utility\Utility.csproj">
+      <Project>{A060D3E9-05E4-4DB0-96F3-CD916DFC941B}</Project>
+      <Name>Utility</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bar2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bar3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MainBase.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HeadingBar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HeadingBar1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SubtaskBar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SubtaskBar1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\line.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon5-2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon5a.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\people.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\schoolhouse.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\people1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\graduate.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\person.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chalkboard2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clock.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blue.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\orange.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lightblue.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MainBarsmall.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pipe1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pipe2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pipe3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pipe4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\school.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Public.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DownArrow.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\DataSources\DataLayer.School.datasource" />
+    <None Include="Properties\DataSources\DataLayer.StudentProfile.datasource" />
+    <None Include="Properties\DataSources\DataLayer.User.datasource" />
+    <None Include="Resources\checkmark.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ToolBar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EdoftDashBoard copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EdoftDashBoard.tif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EdoftDashBoard.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnInstitute.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnemployee.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnuser.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnstudent.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtimetable.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbreports.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnresult.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnfees.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EdoftDashBoard1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbreports1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnuser1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtimetable1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnemployee1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnfees1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnInstitute1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnresult1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picbtnstudent1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dashbutton.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dashbutton1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\DataSources\DataLayer.V_Department.datasource" />
+    <None Include="Properties\DataSources\DataLayer.V_Branch.datasource" />
+    <None Include="Resources\dashbutton2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OS X Wallpaper.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\DataSources\DataLayer.V_Class.datasource" />
+    <None Include="Properties\DataSources\DataLayer.V_Employee.datasource" />
+    <None Include="Properties\DataSources\DataLayer.V_FeesManagement.datasource" />
+    <None Include="Properties\DataSources\DataLayer.V_OutstandingList.datasource" />
+    <None Include="Properties\DataSources\DataLayer.V_StudentProfile.datasource" />
+    <None Include="Resources\tabBar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Alpha Dista Icon 050483.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Alpha Dista Icon 050626.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Back.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Font.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Forward.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\graph.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\graph1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Group List 1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Help2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Home1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\illustrator old school.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MainBase.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MainBase1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MainBase11.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MainBaseT.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MainBaseTime.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mnuBar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mnuBar1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\person1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\schoolhouse1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Spreadsheet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Spreadsheet1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SubtaskBar2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tabBar1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tabBar11.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\UnderLine.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Winrar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\miceo button layout 1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\miceo button layout 1 copy.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\grpRecess1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\grpFromToDays.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\grpFromToDays1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Days.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Unt1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitle.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitle1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OS X Wallpaper1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Dash.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Close1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Back1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HomeT.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Group ListT.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FontT.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\illustrator old schoolT.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WinrarT.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\All.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\All1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HomeT1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="EDOFTDataSet4.xsc">
+      <DependentUpon>EDOFTDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="EDOFTDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>EDOFTDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="EDOFTDataSet4.xss">
+      <DependentUpon>EDOFTDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\panT.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="EDOFTDataSet11.xsc">
+      <DependentUpon>EDOFTDataSet11.xsd</DependentUpon>
+    </None>
+    <None Include="EDOFTDataSet11.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>EDOFTDataSet11.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="EDOFTDataSet11.xss">
+      <DependentUpon>EDOFTDataSet11.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\Printer.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="EDOFTDataSet21.xsc">
+      <DependentUpon>EDOFTDataSet21.xsd</DependentUpon>
+    </None>
+    <None Include="EDOFTDataSet21.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>EDOFTDataSet21.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="EDOFTDataSet21.xss">
+      <DependentUpon>EDOFTDataSet21.xsd</DependentUpon>
+    </None>
+    <None Include="EDOFTDataSet31.xsc">
+      <DependentUpon>EDOFTDataSet31.xsd</DependentUpon>
+    </None>
+    <None Include="EDOFTDataSet31.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>EDOFTDataSet31.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="EDOFTDataSet31.xss">
+      <DependentUpon>EDOFTDataSet31.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\bgFees.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Reports\Fees\DataSetFeesChallan.xsc">
+      <DependentUpon>DataSetFeesChallan.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\Fees\DataSetFeesChallan.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetFeesChallan.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Reports\Fees\DataSetFeesChallan.xss">
+      <DependentUpon>DataSetFeesChallan.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\Printer1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BackGround.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BackGround1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GridHeader1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GridShadow2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GridShadow.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GridHeader.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Refresh.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BackGround3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="EdoftExpress_TemporaryKey.pfx" />
+    <None Include="Reports\Fees\DataSetVoucher.xsc">
+      <DependentUpon>DataSetVoucher.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\Fees\DataSetVoucher.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetVoucher.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Reports\Fees\DataSetVoucher.xss">
+      <DependentUpon>DataSetVoucher.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\Fees\DataSetV_StudentProfile.xsc">
+      <DependentUpon>DataSetV_StudentProfile.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\Fees\DataSetV_StudentProfile.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetV_StudentProfile.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Reports\Fees\DataSetV_StudentProfile.xss">
+      <DependentUpon>DataSetV_StudentProfile.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\Classroom1.jpg" />
+    <None Include="Resources\DayPeriod1.jpg" />
+    <Content Include="PrintPreview.htm" />
+    <Content Include="PrintPreview.js" />
+    <None Include="Resources\EdoftBar.jpg" />
+    <None Include="Resources\EdoftBar1.jpg" />
+    <Content Include="Resources\Section.jpg" />
+    <None Include="Resources\Test.htm" />
+    <None Include="Resources\Section1.jpg" />
+    <None Include="Resources\Subject1.jpg" />
+    <None Include="Resources\Teacher1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Reports\ReportSource\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EdoftExpress", "EdoftExpress.csproj", "{6EA3A40B-DADC-4586-A1C8-75B1D11B710B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataLayer", "CodePlumber\DataLayer\DataLayer.csproj", "{EA5DE58A-7FEC-41BA-A178-D6E616CD91E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DomainLayer", "CodePlumber\DomainLayer\DomainLayer.csproj", "{B0C314E3-FCBB-4B4B-BE6B-3BBCC264B5AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransactionLayer", "CodePlumber\TransactionLayer\TransactionLayer.csproj", "{143F8667-34FF-4181-87FE-BFBBCD97B1C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utility", "CodePlumber\Utility\Utility.csproj", "{A060D3E9-05E4-4DB0-96F3-CD916DFC941B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBCustomAction", "DBCustomAction\DBCustomAction.csproj", "{C82B8374-08A3-45B9-AC20-B5E32435821F}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "EDOFTInstaller", "EDOFTInstaller\EDOFTInstaller.vdproj", "{05094F05-972A-4F0B-A6EC-BBD2D8F15505}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6EA3A40B-DADC-4586-A1C8-75B1D11B710B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EA3A40B-DADC-4586-A1C8-75B1D11B710B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EA3A40B-DADC-4586-A1C8-75B1D11B710B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EA3A40B-DADC-4586-A1C8-75B1D11B710B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA5DE58A-7FEC-41BA-A178-D6E616CD91E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA5DE58A-7FEC-41BA-A178-D6E616CD91E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA5DE58A-7FEC-41BA-A178-D6E616CD91E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA5DE58A-7FEC-41BA-A178-D6E616CD91E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0C314E3-FCBB-4B4B-BE6B-3BBCC264B5AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0C314E3-FCBB-4B4B-BE6B-3BBCC264B5AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0C314E3-FCBB-4B4B-BE6B-3BBCC264B5AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0C314E3-FCBB-4B4B-BE6B-3BBCC264B5AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{143F8667-34FF-4181-87FE-BFBBCD97B1C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{143F8667-34FF-4181-87FE-BFBBCD97B1C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{143F8667-34FF-4181-87FE-BFBBCD97B1C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{143F8667-34FF-4181-87FE-BFBBCD97B1C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A060D3E9-05E4-4DB0-96F3-CD916DFC941B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A060D3E9-05E4-4DB0-96F3-CD916DFC941B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A060D3E9-05E4-4DB0-96F3-CD916DFC941B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A060D3E9-05E4-4DB0-96F3-CD916DFC941B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C82B8374-08A3-45B9-AC20-B5E32435821F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C82B8374-08A3-45B9-AC20-B5E32435821F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C82B8374-08A3-45B9-AC20-B5E32435821F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C82B8374-08A3-45B9-AC20-B5E32435821F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05094F05-972A-4F0B-A6EC-BBD2D8F15505}.Debug|Any CPU.ActiveCfg = Debug
+		{05094F05-972A-4F0B-A6EC-BBD2D8F15505}.Release|Any CPU.ActiveCfg = Release
+		{05094F05-972A-4F0B-A6EC-BBD2D8F15505}.Release|Any CPU.Build.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

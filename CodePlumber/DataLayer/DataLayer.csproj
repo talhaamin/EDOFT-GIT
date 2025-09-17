@@ -1,0 +1,339 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{EA5DE58A-7FEC-41BA-A178-D6E616CD91E1}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DataLayer</RootNamespace>
+    <AssemblyName>DataLayerAssembly</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DAL.cs">
+      <DependentUpon>DAL.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="DAL.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DAL.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="DataLayerBase\DataBase.cs" />
+    <Compile Include="DataLayerBase\IData.cs" />
+    <Compile Include="DataPartialEntities\Achievement.cs" />
+    <Compile Include="DataPartialEntities\Activity.cs" />
+    <Compile Include="DataPartialEntities\AdmissionType.cs" />
+    <Compile Include="DataPartialEntities\Advertisement.cs" />
+    <Compile Include="DataPartialEntities\Allowance.cs" />
+    <Compile Include="DataPartialEntities\AllowanceType.cs" />
+    <Compile Include="DataPartialEntities\ApplicantActivity.cs" />
+    <Compile Include="DataPartialEntities\ApplicantEducation.cs" />
+    <Compile Include="DataPartialEntities\ApplicantEmploymentHistory.cs" />
+    <Compile Include="DataPartialEntities\ApplicantReference.cs" />
+    <Compile Include="DataPartialEntities\AppraisalType.cs" />
+    <Compile Include="DataPartialEntities\ApprovedBy.cs" />
+    <Compile Include="DataPartialEntities\ApprovedToBeHired.cs" />
+    <Compile Include="DataPartialEntities\Aspect.cs" />
+    <Compile Include="DataPartialEntities\Asset.cs" />
+    <Compile Include="DataPartialEntities\AssetAccount.cs" />
+    <Compile Include="DataPartialEntities\AssetClass.cs" />
+    <Compile Include="DataPartialEntities\AssetDisposal.cs" />
+    <Compile Include="DataPartialEntities\AssetDisposalDetail.cs" />
+    <Compile Include="DataPartialEntities\AssetTransfer.cs" />
+    <Compile Include="DataPartialEntities\AssetTransferDetail.cs" />
+    <Compile Include="DataPartialEntities\Author.cs" />
+    <Compile Include="DataPartialEntities\Bed.cs" />
+    <Compile Include="DataPartialEntities\Bonus.cs" />
+    <Compile Include="DataPartialEntities\BonusType.cs" />
+    <Compile Include="DataPartialEntities\Book.cs" />
+    <Compile Include="DataPartialEntities\BookDetail.cs" />
+    <Compile Include="DataPartialEntities\BookIssue.cs" />
+    <Compile Include="DataPartialEntities\BookIssueDetail.cs" />
+    <Compile Include="DataPartialEntities\BookReceive.cs" />
+    <Compile Include="DataPartialEntities\BookReceiveDetail.cs" />
+    <Compile Include="DataPartialEntities\BookRequisition.cs" />
+    <Compile Include="DataPartialEntities\BookRequisitionDetail.cs" />
+    <Compile Include="DataPartialEntities\BookReserve.cs" />
+    <Compile Include="DataPartialEntities\BookReserveDetail.cs" />
+    <Compile Include="DataPartialEntities\BookReturn.cs" />
+    <Compile Include="DataPartialEntities\BookReturnDetail.cs" />
+    <Compile Include="DataPartialEntities\BookType.cs" />
+    <Compile Include="DataPartialEntities\Branch.cs" />
+    <Compile Include="DataPartialEntities\Building.cs" />
+    <Compile Include="DataPartialEntities\BuildingBranch.cs" />
+    <Compile Include="DataPartialEntities\CashPayment.cs" />
+    <Compile Include="DataPartialEntities\CauseType.cs" />
+    <Compile Include="DataPartialEntities\ChequePayment.cs" />
+    <Compile Include="DataPartialEntities\Circular.cs" />
+    <Compile Include="DataPartialEntities\CircularDetail.cs" />
+    <Compile Include="DataPartialEntities\CircularType.cs" />
+    <Compile Include="DataPartialEntities\Class.cs" />
+    <Compile Include="DataPartialEntities\CoditionType.cs" />
+    <Compile Include="DataPartialEntities\Component.cs" />
+    <Compile Include="DataPartialEntities\CountryVisited.cs" />
+    <Compile Include="DataPartialEntities\CreditPayment.cs" />
+    <Compile Include="DataPartialEntities\Deduction.cs" />
+    <Compile Include="DataPartialEntities\DeductionType.cs" />
+    <Compile Include="DataPartialEntities\Department.cs" />
+    <Compile Include="DataPartialEntities\DepreciationMethod.cs" />
+    <Compile Include="DataPartialEntities\DisposalBuyer.cs" />
+    <Compile Include="DataPartialEntities\DisposalType.cs" />
+    <Compile Include="DataPartialEntities\Donation.cs" />
+    <Compile Include="DataPartialEntities\DonationDetail.cs" />
+    <Compile Include="DataPartialEntities\DonationType.cs" />
+    <Compile Include="DataPartialEntities\EmloyeeLeave.cs" />
+    <Compile Include="DataPartialEntities\Employee.cs" />
+    <Compile Include="DataPartialEntities\EmployeeAttendance.cs" />
+    <Compile Include="DataPartialEntities\EmployeeClearance.cs" />
+    <Compile Include="DataPartialEntities\EmployeeEducation.cs" />
+    <Compile Include="DataPartialEntities\EmployeeExitInterview.cs" />
+    <Compile Include="DataPartialEntities\EmployeeGeneralApplication.cs" />
+    <Compile Include="DataPartialEntities\EmployeeMedicalInformation.cs" />
+    <Compile Include="DataPartialEntities\EmployeePerformance.cs" />
+    <Compile Include="DataPartialEntities\EmployeePerformanceDetail.cs" />
+    <Compile Include="DataPartialEntities\EmployeeRequisition.cs" />
+    <Compile Include="DataPartialEntities\EmployeeTransfer.cs" />
+    <Compile Include="DataPartialEntities\EmploymeeHistory.cs" />
+    <Compile Include="DataPartialEntities\EmploymeeHistoryDetail.cs" />
+    <Compile Include="DataPartialEntities\EmploymentHistory.cs" />
+    <Compile Include="DataPartialEntities\Ethnic.cs" />
+    <Compile Include="DataPartialEntities\FeesAccount.cs" />
+    <Compile Include="DataPartialEntities\FeesManagement.cs" />
+    <Compile Include="DataPartialEntities\FeesManagementDetail.cs" />
+    <Compile Include="DataPartialEntities\FeesSchedule.cs" />
+    <Compile Include="DataPartialEntities\FeesScheduleDetail.cs" />
+    <Compile Include="DataPartialEntities\FeesType.cs" />
+    <Compile Include="DataPartialEntities\FeesTypeClassification.cs" />
+    <Compile Include="DataPartialEntities\Fine.cs" />
+    <Compile Include="DataPartialEntities\FineType.cs" />
+    <Compile Include="DataPartialEntities\Floor.cs" />
+    <Compile Include="DataPartialEntities\Fuel.cs" />
+    <Compile Include="DataPartialEntities\FurnitureAndEquipmentMaintenance.cs" />
+    <Compile Include="DataPartialEntities\Holiday.cs" />
+    <Compile Include="DataPartialEntities\Hostel.cs" />
+    <Compile Include="DataPartialEntities\InterviewEvaluation.cs" />
+    <Compile Include="DataPartialEntities\Invoice.cs" />
+    <Compile Include="DataPartialEntities\InvoiceDetail.cs" />
+    <Compile Include="DataPartialEntities\Item.cs" />
+    <Compile Include="DataPartialEntities\ItemCategory.cs" />
+    <Compile Include="DataPartialEntities\ItemIssue.cs" />
+    <Compile Include="DataPartialEntities\ItemIssueDetail.cs" />
+    <Compile Include="DataPartialEntities\ItemReceive.cs" />
+    <Compile Include="DataPartialEntities\ItemReceiveDetail.cs" />
+    <Compile Include="DataPartialEntities\ItemRequisition.cs" />
+    <Compile Include="DataPartialEntities\ItemType.cs" />
+    <Compile Include="DataPartialEntities\JobApplication.cs" />
+    <Compile Include="DataPartialEntities\JobTitle.cs" />
+    <Compile Include="DataPartialEntities\JobType.cs" />
+    <Compile Include="DataPartialEntities\Language.cs" />
+    <Compile Include="DataPartialEntities\Laundry.cs" />
+    <Compile Include="DataPartialEntities\LeaveAccount.cs" />
+    <Compile Include="DataPartialEntities\LeaveType.cs" />
+    <Compile Include="DataPartialEntities\LibraryMember.cs" />
+    <Compile Include="DataPartialEntities\LibraryMemberType.cs" />
+    <Compile Include="DataPartialEntities\Location.cs" />
+    <Compile Include="DataPartialEntities\MaintenanceArea.cs" />
+    <Compile Include="DataPartialEntities\MaintenanceAreaDetail.cs" />
+    <Compile Include="DataPartialEntities\MaintenanceAreaType.cs" />
+    <Compile Include="DataPartialEntities\MaintenanceAreaTypeDetail.cs" />
+    <Compile Include="DataPartialEntities\MaritalStatusType.cs" />
+    <Compile Include="DataPartialEntities\MedicalInformation.cs" />
+    <Compile Include="DataPartialEntities\Medium.cs" />
+    <Compile Include="DataPartialEntities\Notice.cs" />
+    <Compile Include="DataPartialEntities\OtherChild.cs" />
+    <Compile Include="DataPartialEntities\ParentStatus.cs" />
+    <Compile Include="DataPartialEntities\Parking.cs" />
+    <Compile Include="DataPartialEntities\PaymentType.cs" />
+    <Compile Include="DataPartialEntities\PayOrderPayment.cs" />
+    <Compile Include="DataPartialEntities\Payroll.cs" />
+    <Compile Include="DataPartialEntities\PerformanceCharacteristicsType.cs" />
+    <Compile Include="DataPartialEntities\PointOfSale.cs" />
+    <Compile Include="DataPartialEntities\PreviousSchoolDetail.cs" />
+    <Compile Include="DataPartialEntities\Publisher.cs" />
+    <Compile Include="DataPartialEntities\PurchaseDetail.cs" />
+    <Compile Include="DataPartialEntities\PurchaseOrder.cs" />
+    <Compile Include="DataPartialEntities\Rack.cs" />
+    <Compile Include="DataPartialEntities\Recess.cs" />
+    <Compile Include="DataPartialEntities\Reference.cs" />
+    <Compile Include="DataPartialEntities\Relative.cs" />
+    <Compile Include="DataPartialEntities\Religion.cs" />
+    <Compile Include="DataPartialEntities\RequestType.cs" />
+    <Compile Include="DataPartialEntities\RequisitionDetail.cs" />
+    <Compile Include="DataPartialEntities\ReturnToStock.cs" />
+    <Compile Include="DataPartialEntities\ReturnToStockDetail.cs" />
+    <Compile Include="DataPartialEntities\ReturnToVendor.cs" />
+    <Compile Include="DataPartialEntities\ReturnToVendorDetail.cs" />
+    <Compile Include="DataPartialEntities\Room.cs" />
+    <Compile Include="DataPartialEntities\RoomAvailability.cs" />
+    <Compile Include="DataPartialEntities\RoomAvailabilityDetail.cs" />
+    <Compile Include="DataPartialEntities\RoomFor.cs" />
+    <Compile Include="DataPartialEntities\RoomTiming.cs" />
+    <Compile Include="DataPartialEntities\School.cs" />
+    <Compile Include="DataPartialEntities\SchoolDays.cs" />
+    <Compile Include="DataPartialEntities\Section.cs" />
+    <Compile Include="DataPartialEntities\SectionDaysTiming.cs" />
+    <Compile Include="DataPartialEntities\SectionTiming.cs" />
+    <Compile Include="DataPartialEntities\Session.cs" />
+    <Compile Include="DataPartialEntities\Shelf.cs" />
+    <Compile Include="DataPartialEntities\StatusType.cs" />
+    <Compile Include="DataPartialEntities\StudentDailyAttendance.cs" />
+    <Compile Include="DataPartialEntities\StudentPeriodAttendance.cs" />
+    <Compile Include="DataPartialEntities\StudentProfile.cs" />
+    <Compile Include="DataPartialEntities\Subject.cs" />
+    <Compile Include="DataPartialEntities\SubjectAvailability.cs" />
+    <Compile Include="DataPartialEntities\SubjectAvailabilityDetail.cs" />
+    <Compile Include="DataPartialEntities\SubjectRelation.cs" />
+    <Compile Include="DataPartialEntities\SubjectRelationDetail.cs" />
+    <Compile Include="DataPartialEntities\SubjectTiming.cs" />
+    <Compile Include="DataPartialEntities\SubSubjectType.cs" />
+    <Compile Include="DataPartialEntities\Suffix.cs" />
+    <Compile Include="DataPartialEntities\Tax.cs" />
+    <Compile Include="DataPartialEntities\TaxType.cs" />
+    <Compile Include="DataPartialEntities\TeacherAvailability.cs" />
+    <Compile Include="DataPartialEntities\TeacherAvailabilityDetail.cs" />
+    <Compile Include="DataPartialEntities\TeacherClassSubject.cs" />
+    <Compile Include="DataPartialEntities\TeacherTiming.cs" />
+    <Compile Include="DataPartialEntities\Template.cs" />
+    <Compile Include="DataPartialEntities\TimetableSetup.cs" />
+    <Compile Include="DataPartialEntities\Title.cs" />
+    <Compile Include="DataPartialEntities\TransportSchedule.cs" />
+    <Compile Include="DataPartialEntities\TransportScheduleDetail.cs" />
+    <Compile Include="DataPartialEntities\TransportStaff.cs" />
+    <Compile Include="DataPartialEntities\User.cs" />
+    <Compile Include="DataPartialEntities\UserGroup.cs" />
+    <Compile Include="DataPartialEntities\Vehicle.cs" />
+    <Compile Include="DataPartialEntities\VehicleMaintenance.cs" />
+    <Compile Include="DataPartialEntities\VehicleRoute.cs" />
+    <Compile Include="DataPartialEntities\VehicleRouteDetail.cs" />
+    <Compile Include="DataPartialEntities\VehicleStudent.cs" />
+    <Compile Include="DataPartialEntities\VehicleType.cs" />
+    <Compile Include="DataPartialEntities\Vendor.cs" />
+    <Compile Include="DataPartialEntities\VendorType.cs" />
+    <Compile Include="Extension\DataExtension.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Utility\Utility.csproj">
+      <Project>{A060D3E9-05E4-4DB0-96F3-CD916DFC941B}</Project>
+      <Name>Utility</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DAL.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>DAL.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="DAL.dbml.layout">
+      <DependentUpon>DAL.dbml</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
